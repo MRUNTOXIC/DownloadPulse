@@ -1,6 +1,6 @@
 # DownloadPulse ⚡
 
-[![Version](https://img.shields.io/badge/version-1.0.0-white.svg?style=flat-square)](https://github.com/bhaveshn5455-cmd/DownloadPulse)
+[![Version](https://img.shields.io/badge/version-1.0.0-white.svg?style=flat-square)](https://github.com/MRUNTOXIC/DownloadPulse)
 [![License](https://img.shields.io/badge/license-ISC-black.svg?style=flat-square)](LICENSE)
 [![Expo](https://img.shields.io/badge/Expo-SDK_54-black.svg?style=flat-square&logo=expo)](https://expo.dev)
 [![React](https://img.shields.io/badge/React_Native-0.81-white.svg?style=flat-square&logo=react)](https://reactnative.dev)
@@ -12,6 +12,16 @@
 It includes an **Ultra-Luxurious 3D Product Website Portal**, a **Cloud REST API**, a **Silent Background Desktop Agent**, and a **React Native Mobile App**.
 
 ---
+
+## Project purpose and impact
+
+DownloadPulse aims to bridge desktop file activity and mobile notifications for developers and users managing long-running downloads and transfers on their own devices. It is an early-stage independent project; download totals, downstream dependencies and community adoption have not yet been established.
+
+Use only on devices you own or are authorized to monitor, with informed consent. Security, privacy, cross-platform testing and reliable notifications are ongoing development priorities. Performance figures and installer availability below are design targets or documented plans, not independently verified release guarantees.
+
+## Maintainer and contributions
+
+Maintained by [MRUNTOXIC](https://github.com/MRUNTOXIC). Contact: kkthakkar45@gmail.com. Bug reports and feature proposals are welcome through [GitHub Issues](https://github.com/MRUNTOXIC/DownloadPulse/issues). See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## 🏗️ System Architecture
 
@@ -87,7 +97,7 @@ When the launcher starts, the following services initialize automatically:
 
 ## 📦 Installers & Download Portal
 
-The **DownloadPulse Website** ([website/](file:///Users/meetjobanputra/Desktop/idea%20by%20janmay/DownloadPulse/website)) provides centralized installer configuration in `src/config/downloads.config.js`:
+The **DownloadPulse Website** ([website/](website/)) provides centralized installer configuration in `src/config/downloads.config.js`:
 
 * **Windows**: `DownloadPulse-Setup.exe` (Official Windows Setup)
 * **macOS**: `DownloadPulse.dmg` (Universal Apple Silicon & Intel Disk Image)
